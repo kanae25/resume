@@ -1,0 +1,127 @@
+%-------------------------
+% Resume in Latex
+% Author: Dat Cao
+% Template: Jake Gutierrez - https://github.com/jakegut/resume
+% Based on: Sourabh Bajaj - https://github.com/sb2nov/resume
+% Template copyright: (c) 2020 Jake Gutierrez; (c) 2015 Sourabh Bajaj.
+% Template and formatting code: MIT; see LICENSE for complete terms.
+% Original personal resume content: not licensed under MIT; all rights reserved.
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{resume}
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Dat Cao} \\ \vspace{1pt}
+    \small \resumePrivateContact%
+    \href{https://linkedin.com/in/hong-dat-cao}{\underline{LinkedIn}} $|$
+    \href{https://github.com/kanae25}{\underline{GitHub}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Swinburne University of Technology}{Hawthorn, VIC}
+      {Bachelor of Computer Science, Major in Software Development}{Feb 2024 -- Dec 2026}
+    \item[] \small{
+      \textbf{Relevant Coursework:} Computer Systems, Networks and Switching, Cloud Computing Architecture, Database Design Project, Business Digitalisation, Data Management and Analytics, Software Testing and Reliability, Advanced Web Development
+    }
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Networking:} TCP/IP, DNS, DHCP, Subnetting, VLANs, Cisco Packet Tracer \\
+     \textbf{Technical Support:} Hardware Troubleshooting, OS Installation, BIOS/UEFI Configuration, Software Configuration, Application Troubleshooting \\
+     \textbf{Cloud \& DevOps:} AWS, Google Cloud Platform, Cloudflare, Vercel, GitHub Actions, CI/CD \\
+     \textbf{Programming \& Databases:} Python, JavaScript, TypeScript, Java, Dart, SQL, MongoDB, PostgreSQL, MySQL, Supabase \\
+     \textbf{Security \& Integration:} REST APIs, Webhooks, OAuth 2.0, JWT, RBAC, RLS, Postman
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Relevant Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://proventrack.com.au}{ProvenTrack}}{Mar 2026 -- Present}
+      {Co-founder \& Full-Stack Developer}{Melbourne, VIC}
+      \resumeItemListStart
+        \resumeItem{Co-founded and maintained a \textbf{cloud-integrated product traceability platform} using Next.js, NestJS, MongoDB and AWS.}
+        \resumeItem{Diagnosed and resolved \textbf{authentication, incomplete registration, duplicate-account and organisation-access issues} across frontend and backend services.}
+        \resumeItem{Implemented security controls encompassing \textbf{role-based access permissions}, email verification, secure token handling and API rate limiting.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {F.t.ured}{Aug 2026 -- Present}
+      {Full Stack \& AI Intern}{}
+      \resumeItemListStart
+        \resumeItem{Integrated GChat functionality across \textbf{Flutter, Supabase and PostgreSQL}, implementing database access controls, membership validation and secure room authorisation.}
+        \resumeItem{Integrated live streaming infrastructure using \textbf{Mux, Supabase Edge Functions and webhooks}, supporting stream lifecycle management, signed playback and stream key rotation.}
+        \resumeItem{Diagnosed realtime connectivity and message synchronisation failures, implementing \textbf{automatic subscription recovery, exponential backoff and message deduplication} to maintain consistent application state.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder's Forge 2025 --- Runner-up}{Jun 2025 -- Sep 2025}
+      {Competition Participant}{MOVSA $\times$ HUB}
+      \resumeItemListStart
+        \resumeItem{Contributed to an intelligent traffic management prototype integrating \textbf{computer vision and adaptive signal control}.}
+        \resumeItem{Applied \textbf{YOLO-based vehicle detection} to generate real-time traffic flow data for congestion monitoring and analysis.}
+        \resumeItem{Evaluated system functionality using traffic throughput, average delay, queue length and emergency vehicle clearance metrics.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{ShieldMail} $|$ \emph{Python, FastAPI, React, scikit-learn}}{Nov 2025}
+          \resumeItemListStart
+            \resumeItem{Integrated frontend, backend and machine learning services into an email spam detection application with probability-based classification.}
+            \resumeItem{Implemented \textbf{API validation, error handling and CORS configuration}, alongside analytics dashboards for monitoring prediction results and historical data.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Police Enforcement Dashboard} $|$ \emph{KNIME, D3.js, JavaScript, HTML, CSS}}{Jun 2025}
+          \resumeItemListStart
+            \resumeItem{Processed and transformed Australian government datasets using \textbf{KNIME}, exporting structured CSV files for interactive reporting and analysis.}
+            \resumeItem{Implemented interactive data visualisations and resolved data-binding inconsistencies through testing and validation.}
+          \resumeItemListEnd
+
+
+          
+    \resumeSubHeadingListEnd
+
+    
+
+
+
+%
+
+
+
+%-------------------------------------------
+\end{document}

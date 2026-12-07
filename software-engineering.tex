@@ -1,0 +1,127 @@
+%-------------------------
+% Resume in Latex
+% Author: Dat Cao
+% Template: Jake Gutierrez - https://github.com/jakegut/resume
+% Based on: Sourabh Bajaj - https://github.com/sb2nov/resume
+% Template copyright: (c) 2020 Jake Gutierrez; (c) 2015 Sourabh Bajaj.
+% Template and formatting code: MIT; see LICENSE for complete terms.
+% Original personal resume content: not licensed under MIT; all rights reserved.
+%------------------------
+
+\documentclass[a4paper,11pt]{article}
+\usepackage{resume}
+
+\begin{document}
+
+%----------HEADING----------
+
+\begin{center}
+    \textbf{\Huge \scshape Dat Cao} \\ \vspace{1pt}
+    \small \resumePrivateContact%
+    \href{https://linkedin.com/in/hong-dat-cao}{\underline{LinkedIn}} $|$
+    \href{https://github.com/kanae25}{\underline{GitHub}}
+\end{center}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {Swinburne University of Technology}{Hawthorn, VIC}
+      {Bachelor of Computer Science, Major in Software Development}{Feb 2024 -- Dec 2026}
+    \item[] \small{
+      \textbf{Relevant Coursework:} Advanced Web Development, Object Oriented Programming, Data Structures and Patterns, Concurrent Programming, Software Architectures and Design, Software Testing and Reliability, Database Design Project, Cloud Computing Architecture
+    }
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages:} TypeScript, JavaScript, Python, Java, Dart, SQL, HTML/CSS \\
+     \textbf{Frameworks \& Libraries:} React, Next.js, NestJS, Flutter, FastAPI, Flask, Vite, Zod, D3.js, scikit-learn \\
+     \textbf{Databases:} MongoDB, PostgreSQL, MySQL, Supabase \\
+     \textbf{Cloud \& DevOps:} AWS, Google Cloud Platform, Cloudflare, Vercel, Docker, GitHub Actions, CI/CD \\
+     \textbf{APIs \& Security:} REST APIs, Webhooks, OAuth 2.0, JWT, RBAC, RLS, Third-party API Integration
+    }}
+ \end{itemize}
+
+
+%-----------EXPERIENCE-----------
+\section{Relevant Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {\href{https://proventrack.com.au}{ProvenTrack}}{Mar 2026 -- Present}
+      {Co-founder \& Full-Stack Developer}{Melbourne, VIC}
+      \resumeItemListStart
+        \resumeItem{Co-founded and developed a \textbf{QR-based product traceability platform} using Next.js, React, NestJS and MongoDB, supporting digital product passports and organisation management.}
+        \resumeItem{Implemented \textbf{transactional registration and email verification} with hashed tokens, token rotation, resend rate limiting and duplicate-account prevention.}
+        \resumeItem{Developed organisation onboarding workflows, including \textbf{role-based access control}, membership requests, approval routing and secure session management.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {F.t.ured}{Aug 2026 -- Present}
+      {Full Stack \& AI Intern}{}
+      \resumeItemListStart
+        \resumeItem{Developed GChat community messaging functionality using \textbf{Flutter, Dart, Supabase and PostgreSQL}, supporting room creation, membership management and role-based access control.}
+        \resumeItem{Implemented live streaming functionality integrating \textbf{Mux, RTMPS publishing and signed HLS playback}, alongside Flutter broadcaster and viewer interfaces.}
+        \resumeItem{Engineered \textbf{optimistic message sending, ID-based retry mechanisms and realtime message reconciliation} to prevent duplicate submissions and maintain consistent conversation state.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Founder's Forge 2025 --- Runner-up}{Jun 2025 -- Sep 2025}
+      {Competition Participant}{MOVSA $\times$ HUB}
+      \resumeItemListStart
+        \resumeItem{Contributed to an \textbf{AI-powered adaptive traffic light system} designed to optimise traffic signals and prioritise emergency vehicles.}
+        \resumeItem{Applied \textbf{YOLO-based computer vision} to detect and count vehicles from video streams, generating traffic flow data for signal control logic.}
+        \resumeItem{Evaluated system performance using throughput, average delay, P95 queue length and emergency vehicle clearance time.}
+      \resumeItemListEnd
+      
+% -----------Multiple Positions Heading-----------
+%    \resumeSubSubheading
+%     {Software Engineer I}{Oct 2014 - Sep 2016}
+%     \resumeItemListStart
+%        \resumeItem{Apache Beam}
+%          {Apache Beam is a unified model for defining both batch and streaming data-parallel processing pipelines}
+%     \resumeItemListEnd
+%    \resumeSubHeadingListEnd
+%-------------------------------------------
+
+
+
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\section{Projects}
+    \resumeSubHeadingListStart
+      \resumeProjectHeading
+          {\textbf{ShieldMail} $|$ \emph{React, Vite, Python, FastAPI, scikit-learn}}{Nov 2025}
+          \resumeItemListStart
+            \resumeItem{Developed a full-stack email spam detection application integrating a React frontend, FastAPI backend and \textbf{Multinomial Naive Bayes classifier} for probability-based predictions.}
+            \resumeItem{Implemented REST API endpoints with Pydantic validation, supporting prediction history, user feedback and interactive analytics dashboards.}
+          \resumeItemListEnd
+
+      \resumeProjectHeading
+          {\textbf{Police Enforcement Dashboard} $|$ \emph{HTML, CSS, JavaScript, D3.js, KNIME}}{Jun 2025}
+          \resumeItemListStart
+            \resumeItem{Developed an interactive data visualisation dashboard using \textbf{D3.js and JavaScript} to analyse Australian police enforcement data across multiple offence categories.}
+            \resumeItem{Implemented dynamic filtering, hover tooltips, grouped bar charts and heatmaps using structured datasets processed through KNIME.}
+          \resumeItemListEnd
+
+
+          
+    \resumeSubHeadingListEnd
+
+    
+
+
+
+%
+
+
+
+%-------------------------------------------
+\end{document}
