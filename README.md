@@ -38,12 +38,6 @@ Both resumes compile without private configuration, displaying the name, LinkedI
 
 `contact.tex` is ignored by Git and must never be committed or published. PDFs containing private contact details must remain local.
 
-## Commit convention
-
-Use Conventional Commits: `<type>(<scope>): <description>`, with a concise, lowercase imperative description. Supported types are `feat`, `fix`, `refactor`, `docs`, `style`, `chore` and `build`.
-
-Example: `docs(repo): document resume build instructions`.
-
 ## Template attribution
 
 Formatting is adapted from [Jake's Resume by Jake Gutierrez](https://github.com/jakegut/resume), based on [Sourabh Bajaj's resume template](https://github.com/sb2nov/resume).
