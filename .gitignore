@@ -1,0 +1,37 @@
+# LaTeX generated files
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.xdv
+*.pdf
+
+# Build directories
+build/
+out/
+
+# macOS
+.DS_Store
+
+# Editor settings
+.vscode/
+
+# Private professional information
+/PROFILE.md
+/contact.tex
+
+# Local AI agent instructions
+/AGENTS.md
+/CLAUDE.md
+
+# Original Overleaf template
+/main.tex
+
+# Private documents and configuration
+/private/
+/documents/
+.env
+.env.*
